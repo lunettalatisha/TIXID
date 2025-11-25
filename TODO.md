@@ -1,0 +1,2 @@
+- [x] Remove static table rows from resources/views/admin/cinema/index.blade.php
+- [x] Fix datatables method in app/Http/Controllers/CinemaController.php to query cinemas and set up correct columns/actions
